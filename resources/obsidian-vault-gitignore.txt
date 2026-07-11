@@ -1,0 +1,47 @@
+# Binary attachments belong in the GCS vault backup, not git.
+*.avif
+*.bmp
+*.gif
+*.heic
+*.jpeg
+*.jpg
+*.png
+*.svg
+*.tif
+*.tiff
+*.webp
+
+*.7z
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
+*.rar
+*.xls
+*.xlsx
+*.zip
+
+*.avi
+*.flac
+*.m4a
+*.mkv
+*.mov
+*.mp3
+*.mp4
+*.ogg
+*.wav
+
+.obsidian/plugins/iconic/data.json.backup*
+
+# Python virtualenvs and caches for local automation scripts (Agents/scripts).
+# The venv is large (torch/pyannote) and machine-specific — recreate with
+# `uv sync`. It is also excluded from the GCS vault backup (sync_vault_gcs.sh).
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets: HuggingFace token for the voice-memo diarization model. Never commit.
+.env
+
+.firecrawl

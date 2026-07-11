@@ -1,0 +1,18 @@
+[project]
+name = "obsidian-vault-scripts"
+version = "0.1.0"
+description = "Local Obsidian vault automation scripts for voice-memo transcription and diarization."
+requires-python = ">=3.11"
+dependencies = [
+    # Apple-Silicon-optimized Whisper transcription (word-level timestamps).
+    "mlx-whisper>=0.4.0",
+    # Speaker diarization. Pulls torch and torchaudio.
+    "pyannote.audio>=3.1",
+    # Loads Agents/scripts/.env for Hugging Face authentication.
+    "python-dotenv>=1.0",
+]
+
+[tool.uv]
+# This project only provides a venv for the transcription tools; it is not a
+# distributable package, so uv should not build or install the project root.
+package = false
